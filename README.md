@@ -53,6 +53,10 @@ gcc main.c functions.c -o clinic
 
 On Windows the output is `clinic.exe`.
 
+## Demo
+
+[docs/demo.mp4](docs/demo.mp4) - a short screen recording of the program running in a terminal: the admin password check, adding a patient, reserving a slot, and user mode showing the patient and today's reservations.
+
 ## Files
 
 - `main.c` - mode selection menu and the main loop.
